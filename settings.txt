@@ -1,0 +1,34 @@
+EnablePort	0	0:built-in terminal  1:teraterm,rLogin
+Port	3		x of COMx
+UseMPS	1		0:MPC  1:MPS
+EnableLPPort	0	0:built-in printer console 1:external printer 
+LPPort	\\.\LPT1	external printer port
+EnableTrace	0	
+TraceFile	tracelog.txt		
+
+ROMFiles	D:\swtpc\swtpc6800emulator\roms\SWTBUG.S19	
+ROMFiles	-	ROMFiles		
+ROMFiles	D:\swtpc\swtpc6800emulator\roms\PROM680.S	ROMFiles		
+ROMSelect	0	
+
+DOSType	1	
+
+Disk0Files		-	
+Disk0Files		D:\swtpc\swtpc6800emulator\flex\WORKB.DSK	test	
+Disk0Files		-	
+Disk0Select	0	
+
+Disk1Files		-	
+Disk1Files		-			
+Disk1Files		-	
+Disk1Select	0	
+
+Disk2Files		-	
+Disk2Files		-	
+Disk2Files		-	
+Disk2Select	0	
+
+CharSize	105	
+Eco	1		0:normal  1:reduce power and speed	
+ReadMe		readme\readme_j.html	
+ReadMe		readme\readme_e.html	
